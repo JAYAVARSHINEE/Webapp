@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Optical Illusion Perception Analyzer</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+    <div class="container">
+        <h1>Optical Illusion Perception Analyzer</h1>
+        <p>Choose what you perceive from the illusion below.</p>
+
+        <div class="illusion-box">
+            <img id="illusion-img" src="illusion1.svg" alt="Illusion" />
+        </div>
+
+        <div class="options" id="options"></div>
+
+        <button id="nextBtn" onclick="nextIllusion()" style="display:none">Next</button>
+
+        <div id="result"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
